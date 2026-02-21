@@ -63,35 +63,31 @@ data/
     │   └── PNEUMONIA/
     ├── val/
     └── test/
+
 ⚡ Installation
 Prerequisites
-
 Python 3.9+
-
 pip
-
 (Optional) NVIDIA GPU with CUDA
 git clone https://github.com/yourusername/medivision-ai.git
 cd medivision-ai
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+
 🧠 Training the Model
 python -m backend.model.train
 
 Training includes:
-
 Heavy data augmentation
-
 Progressive layer unfreezing
-
 Class-weighted loss
-
 Metric evaluation & model export
+
 🚀 Running the Application
 python run.py
-
 Open: http://localhost:5000
+
 mediVision-ai/
 ├── backend/
 │   ├── app.py
@@ -105,6 +101,8 @@ mediVision-ai/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+
+
 📊 Model Performance
 Metric	Value
 Accuracy	94%
@@ -112,23 +110,18 @@ Precision	92%
 Recall	95%
 F1-Score	93.5%
 AUC	0.96
+
 🔮 Future Enhancements
-
 Multi-disease classification (TB, COVID-19, Lung Cancer)
-
 Grad-CAM heatmaps for explainability
-
 DICOM image support
-
 Mobile application
-
 Hospital system integration (PACS/HIS)
-⚠️ Disclaimer
 
+⚠️ Disclaimer
 MediVision AI is a clinical decision support tool only.
 It does not replace professional medical diagnosis.
-📄 License
 
+📄 License
 MIT License
 
-<p align="center"> <strong>Built with ❤️ by Surya Sivakumar</strong><br/> <em>Powered by PyTorch, EfficientNet, SE & CBAM</em> </p> ```
